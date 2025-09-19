@@ -1,0 +1,6 @@
+# Exclude SSH keys
+*.pub
+id_rsa
+id_dsa
+*.pem
+
